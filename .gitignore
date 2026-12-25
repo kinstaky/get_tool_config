@@ -1,0 +1,8 @@
+/build/
+/target/
+/runs/
+/records/
+__pycache__/
+*.pyc
+*.graw
+*.bak
